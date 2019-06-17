@@ -5,13 +5,12 @@ JSONCpp does not support (As of now):
 2.) Cannot support complex nesting of objects Example:
 DONT SUPPORT:
 Cannot nest accessories :(
-
 `
 	"player" : {
 		"name" : "kyla",
 		"level" : "1",
                 "gear": {
-                    "hat": "warriors hat",
+                    "hat": "warrior's hat",
                     "robe": "robe of destruction",
                     "boots": "steel boots",
                     "accessories" : {
@@ -22,7 +21,7 @@ Cannot nest accessories :(
 
 		"location" : {
 		     "world" : "north pole",
-		     "destination" : "santa workshop",
+		     "destination" : "santa's workshop",
 		     "world-x-position" : "48543.2f",
 		     "world-y-position" : "2849.9f"
 		}
@@ -30,7 +29,9 @@ Cannot nest accessories :(
 	}
 
 `
+
 DO SUPPORT:
+
 `
 	"player" : {
 		"name" : "kyla",
