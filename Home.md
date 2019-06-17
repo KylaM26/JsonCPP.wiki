@@ -41,13 +41,17 @@ DO SUPPORT:
                     "boots": "steel boots"
                 },
 
+                "accessories" : {
+                      "necklace" : "some necklace",
+                      "bracelet" :  "some bracelet"
+                },
+
 		"location" : {
 		     "world" : "north pole",
 		     "destination" : "santa workshop",
 		     "world-x-position" : "48543.2f",
 		     "world-y-position" : "2849.9f"
 		}
-
 	}
 '
 How to use JSONCpp:
