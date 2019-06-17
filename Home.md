@@ -11,7 +11,7 @@ Cannot nest accessories :(
 		"name" : "kyla",
 		"level" : "1",
                 "gear": {
-                    "hat": "warrior's hat",
+                    "hat": "warriors hat",
                     "robe": "robe of destruction",
                     "boots": "steel boots",
                     "accessories" : {
@@ -22,7 +22,7 @@ Cannot nest accessories :(
 
 		"location" : {
 		     "world" : "north pole",
-		     "destination" : "santa's workshop",
+		     "destination" : "santa workshop",
 		     "world-x-position" : "48543.2f",
 		     "world-y-position" : "2849.9f"
 		}
