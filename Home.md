@@ -31,7 +31,25 @@ Cannot nest accessories :(
 
 '
 DO SUPPORT:
+'
+	"player" : {
+		"name" : "kyla",
+		"level" : "1",
+                "gear": {
+                    "hat": "warriors hat",
+                    "robe": "robe of destruction",
+                    "boots": "steel boots"
+                },
 
+		"location" : {
+		     "world" : "north pole",
+		     "destination" : "santa workshop",
+		     "world-x-position" : "48543.2f",
+		     "world-y-position" : "2849.9f"
+		}
+
+	}
+'
 How to use JSONCpp:
 
 Step 1:
